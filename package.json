@@ -7,7 +7,7 @@
     "notes": "antora --stacktrace antora/playbooks/notes.yml"
   },
   "dependencies": {
-    "@antora/lunr-extension": "^1.0.0-alpha.8",
+    "@antora/lunr-extension": "^1.0.0-alpha.13",
     "@djencks/asciidoctor-mathjax": "^0.0.8",
     "@mvik/asciidoctor-hill-chart": "^0.2.1",
     "antora": "^3.2.2",
